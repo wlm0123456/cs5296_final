@@ -1,0 +1,393 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting vllm
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/78/20/f41216b79c87372a9d03175f36fa1411ee61059ce8c557d2691722ea4aae/vllm-0.19.1-cp38-abi3-manylinux_2_31_x86_64.whl (433.1 MB)
+Requirement already satisfied: regex in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (2026.4.4)
+Collecting cachetools (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/fe/c4/cf76242a5da1410917107ff14551764aa405a5fd10cd10cf9a5ca8fa77f4/cachetools-7.0.6-py3-none-any.whl (13 kB)
+Requirement already satisfied: psutil in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (7.2.2)
+Collecting sentencepiece (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c8/89/8deeafbba2871e8fa10f20f17447786f4ac38085925335728d360eaf4cae/sentencepiece-0.2.1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)
+Requirement already satisfied: numpy in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (2.2.6)
+Requirement already satisfied: requests>=2.26.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (2.33.1)
+Requirement already satisfied: tqdm in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (4.67.3)
+Collecting blake3 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1f/d0/add0441e7aaa6b358cac0ddc9246f0799b60d25f06bd542b554afe19fd85/blake3-1.0.8-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (387 kB)
+Collecting py-cpuinfo (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e0/a9/023730ba63db1e494a271cb018dcd361bd2c917ba7004c3e49d5daf795a2/py_cpuinfo-9.0.0-py3-none-any.whl (22 kB)
+Requirement already satisfied: transformers!=5.0.*,!=5.1.*,!=5.2.*,!=5.3.*,!=5.4.*,!=5.5.0,>=4.56.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (5.5.4)
+Requirement already satisfied: tokenizers>=0.21.1 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (0.22.2)
+Collecting protobuf!=6.30.*,!=6.31.*,!=6.32.*,!=6.33.0.*,!=6.33.1.*,!=6.33.2.*,!=6.33.3.*,!=6.33.4.*,>=5.29.6 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/53/1b/3b431694a4dc6d37b9f653f0c64b0a0d9ec074ee810710c0c3da21d67ba7/protobuf-7.34.1-cp310-abi3-manylinux2014_x86_64.whl (324 kB)
+Collecting fastapi>=0.115.0 (from fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/26/a3/0bd5f0cdb0bbc92650e8dc457e9250358411ee5d1b65e42b6632387daf81/fastapi-0.136.0-py3-none-any.whl (117 kB)
+Requirement already satisfied: aiohttp>=3.13.3 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (3.13.5)
+Collecting openai>=2.0.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1e/c1/d6e64ccd0536bf616556f0cad2b6d94a8125f508d25cfd814b1d2db4e2f1/openai-2.32.0-py3-none-any.whl (1.2 MB)
+Collecting pydantic>=2.12.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f3/0a/fd7d723f8f8153418fb40cf9c940e82004fce7e987026b08a68a36dd3fe7/pydantic-2.13.3-py3-none-any.whl (471 kB)
+Collecting prometheus_client>=0.18.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/8d/9b/d4b1e644385499c8346fa9b622a3f030dce14cd6ef8a1871c221a17a67e7/prometheus_client-0.25.0-py3-none-any.whl (64 kB)
+Collecting pillow (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b5/42/bbcb6051030e1e421d103ce7a8ecadf837aa2f39b8f82ef1a8d37c3d4ebc/pillow-12.2.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+Collecting prometheus-fastapi-instrumentator>=7.0.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/27/72/0824c18f3bc75810f55dacc2dd933f6ec829771180245ae3cc976195dec0/prometheus_fastapi_instrumentator-7.1.0-py3-none-any.whl (19 kB)
+Collecting tiktoken>=0.6.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b2/94/443fab3d4e5ebecac895712abd3849b8da93b7b7dec61c7db5c9c7ebe40c/tiktoken-0.12.0-cp310-cp310-manylinux_2_28_x86_64.whl (1.2 MB)
+Collecting lm-format-enforcer==0.11.3 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a0/ef/11292bb0b85cf4c93447cab5a29f64576ed14d3ab4280e35ddd23486594a/lm_format_enforcer-0.11.3-py3-none-any.whl (45 kB)
+Collecting llguidance<1.4.0,>=1.3.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/83/a8/1ff2bedb8f9acb46a2d2d603415d272bb622c142ea86f5b95445cc6e366c/llguidance-1.3.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+Collecting outlines_core==0.2.11 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4e/85/69a450a486824026eca181a8d573aae3ecfdb25f0c2af852065dde17a372/outlines_core-0.2.11-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.3 MB)
+Collecting diskcache==5.6.3 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/3f/27/4570e78fc0bf5ea0ca45eb1de3818a23787af9b390c0b0a0033a1b8236f9/diskcache-5.6.3-py3-none-any.whl (45 kB)
+Collecting lark==1.2.2 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2d/00/d90b10b962b4277f5e64a78b6609968859ff86889f5b898c1a778c06ec00/lark-1.2.2-py3-none-any.whl (111 kB)
+Collecting xgrammar<1.0.0,>=0.1.32 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/62/a9/69fbbcde74ac0ccc914e0eb222ac0916688fe291f9f234852dc77912a1bf/xgrammar-0.1.33-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (42.2 MB)
+Requirement already satisfied: typing_extensions>=4.10 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (4.15.0)
+Requirement already satisfied: filelock>=3.16.1 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (3.29.0)
+Collecting partial-json-parser (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/42/32/658973117bf0fd82a24abbfb94fe73a5e86216e49342985e10acce54775a/partial_json_parser-0.2.1.1.post7-py3-none-any.whl (10 kB)
+Collecting pyzmq>=25.0.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/30/76/8f099f9d6482450428b17c4d6b241281af7ce6a9de8149ca8c1c649f6792/pyzmq-27.1.0-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (854 kB)
+Collecting msgspec (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/19/86/714feeaf3b84cf2027235681725593840153dedd2868578f9f2715e296bb/msgspec-0.21.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (222 kB)
+Collecting gguf>=0.17.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/5e/0c/e0f1eae7535a97476fb903f65301e35da2a66182b8161066b7eb312b2cb8/gguf-0.18.0-py3-none-any.whl (114 kB)
+Collecting mistral_common>=1.10.0 (from mistral_common[image]>=1.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/60/e4/73ad3c27e3fb613c3ce0953c928202c46cddebac3989b87be1b6f305a9f6/mistral_common-1.11.0-py3-none-any.whl (6.5 MB)
+Collecting opencv-python-headless>=4.13.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4b/33/b5db29a6c00eb8f50708110d8d453747ca125c8b805bc437b289dbdcc057/opencv_python_headless-4.13.0.92-cp37-abi3-manylinux_2_28_x86_64.whl (60.4 MB)
+Requirement already satisfied: pyyaml in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from vllm) (6.0.3)
+Collecting einops (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2a/09/f8d8f8f31e4483c10a906437b4ce31bdf3d6d417b73fe33f1a8b59e34228/einops-0.8.2-py3-none-any.whl (65 kB)
+Collecting compressed-tensors==0.15.0.1 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a8/52/93833dc1610e017ac5b7dcd59b8304d8ef67d1114c2d124e728a2cbbea12/compressed_tensors-0.15.0.1-py3-none-any.whl (194 kB)
+Collecting depyf==0.20.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/cf/65/4df6936130b56e1429114e663e7c1576cf845f3aef1b2dd200c0a5d19dba/depyf-0.20.0-py3-none-any.whl (39 kB)
+Collecting cloudpickle (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/88/39/799be3f2f0f38cc727ee3b4f1445fe6d5e4133064ec2e4115069418a5bb6/cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Collecting watchfiles (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/d5/dc/1a680b7458ffa3b14bb64878112aefc8f2e4f73c5af763cbf0bd43100658/watchfiles-1.1.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (455 kB)
+Collecting python-json-logger (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/27/be/0631a861af4d1c875f096c07d34e9a63639560a717130e7a87cbc82b7e3f/python_json_logger-4.1.0-py3-none-any.whl (15 kB)
+Collecting ninja (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ed/de/0e6edf44d6a04dabd0318a519125ed0415ce437ad5a1ec9b9be03d9048cf/ninja-1.13.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (180 kB)
+Collecting pybase64 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1c/22/e89739d8bc9b96c68ead44b4eec42fe555683d9997e4ba65216d384920fc/pybase64-1.4.3-cp310-cp310-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (68 kB)
+Collecting cbor2 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4b/97/c496c71422b2ca18ff2acc5f49e8c45cd7294b7df1359eccec78021b428e/cbor2-5.9.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (255 kB)
+Collecting ijson (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b8/80/99727603cd8a1d32edafa4392f4056b2420bf48c15afd34481c68a2d4435/ijson-3.5.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (130 kB)
+Collecting setproctitle (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0e/f8/17bda581c517678260e6541b600eeb67745f53596dc077174141ba2f6702/setproctitle-1.3.7-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (31 kB)
+Collecting openai-harmony>=0.0.3 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/25/3f/1a192b93bb47c6b44cd98ba8cc1d3d2a9308f1bb700c3017e6352da11bda/openai_harmony-0.0.8-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+Collecting anthropic>=0.71.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/48/5a/72f33204064b6e87601a71a6baf8d855769f8a0c1eaae8d06a1094872371/anthropic-0.96.0-py3-none-any.whl (635 kB)
+Collecting model-hosting-container-standards<1.0.0,>=0.1.13 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/48/94/052452842d39c562237a70345c57ec213a9db22bd25bba998fd2b32d70a7/model_hosting_container_standards-0.1.14-py3-none-any.whl (121 kB)
+Collecting mcp (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/9c/46/f6b4ad632c67ef35209a66127e4bddc95759649dd595f71f13fba11bdf9a/mcp-1.27.0-py3-none-any.whl (215 kB)
+Collecting opentelemetry-sdk>=1.27.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2c/13/a7825118208cb32e6a4edcd0a99f925cbef81e77b3b0aedfd9125583c543/opentelemetry_sdk-1.41.0-py3-none-any.whl (180 kB)
+Collecting opentelemetry-api>=1.27.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/58/ee/99ab786653b3bda9c37ade7e24a7b607a1b1f696063172768417539d876d/opentelemetry_api-1.41.0-py3-none-any.whl (69 kB)
+Collecting opentelemetry-exporter-otlp>=1.27.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e0/f2/f1076fff152858773f22cda146713f9ae3661795af6bacd411a76f2151ac/opentelemetry_exporter_otlp-1.41.0-py3-none-any.whl (7.0 kB)
+Collecting opentelemetry-semantic-conventions-ai>=0.4.1 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/55/22/41fb05f1dc5fda2c468e05a41814c20859016c85117b66c8a257cae814f6/opentelemetry_semantic_conventions_ai-0.5.1-py3-none-any.whl (11 kB)
+Collecting numba==0.61.2 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e2/7d/bfb2805bcfbd479f04f835241ecf28519f6e3609912e3a985aed45e21370/numba-0.61.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.8 MB)
+Collecting torch==2.10.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/16/ee/efbd56687be60ef9af0c9c0ebe106964c07400eade5b0af8902a1d8cd58c/torch-2.10.0-3-cp310-cp310-manylinux_2_28_x86_64.whl (915.5 MB)
+Collecting torchaudio==2.10.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/43/ac/a14425fddd1cf56bb052a3bfd38880258008f8c3cd17f37bba55b3a88ce7/torchaudio-2.10.0-cp310-cp310-manylinux_2_28_x86_64.whl (1.9 MB)
+Collecting torchvision==0.25.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f9/fa/8cce5ca7ffd4da95193232493703d20aa06303f37b119fd23a65df4f239a/torchvision-0.25.0-cp310-cp310-manylinux_2_28_x86_64.whl (8.1 MB)
+Collecting flashinfer-python==0.6.6 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e0/61/385d06755f3ab66333018285657adf0daf8a90a129448231fd09e315bd2e/flashinfer_python-0.6.6-py3-none-any.whl (7.8 MB)
+Collecting flashinfer-cubin==0.6.6 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/12/e8/826f9452bc5f76b94d7eb025f03dcaf1b51b9ed7790386c0285191e69be4/flashinfer_cubin-0.6.6-py3-none-any.whl (267.7 MB)
+Collecting nvidia-cudnn-frontend<1.19.0,>=1.13.0 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/82/a7/765a17c6a9496196c34f269d17dfb902b6c618c0261c0962511e95302e81/nvidia_cudnn_frontend-1.18.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (2.2 MB)
+Collecting nvidia-cutlass-dsl>=4.4.0.dev1 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c6/93/d0ac04b7a963ef9cb75d3ba3dba121424b18d76bf4a23d6bacd6134459c9/nvidia_cutlass_dsl-4.5.0.dev0-py3-none-any.whl (10 kB)
+Collecting quack-kernels>=0.2.7 (from vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/3f/63/e80a50a1af53f102535fd701abaeb8f1d5c294223027b794fd5279b30a9e/quack_kernels-0.3.11-py3-none-any.whl (240 kB)
+Collecting loguru (from compressed-tensors==0.15.0.1->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0c/29/0348de65b8cc732daa3e33e67806420b2ae89bdce2b04af740289c5c6c8c/loguru-0.7.3-py3-none-any.whl (61 kB)
+Collecting astor (from depyf==0.20.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c3/88/97eef84f48fa04fbd6750e62dcceafba6c63c81b7ac1420856c8dcc0a3f9/astor-0.8.1-py2.py3-none-any.whl (27 kB)
+Requirement already satisfied: dill in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from depyf==0.20.0->vllm) (0.4.1)
+Collecting apache-tvm-ffi!=0.1.8,!=0.1.8.post0,<0.2,>=0.1.6 (from flashinfer-python==0.6.6->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f3/e3/436b573a23ef171c14e90181ff379819ef8481d8236fda9afb29b3b15516/apache_tvm_ffi-0.1.10-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (2.6 MB)
+Requirement already satisfied: click in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from flashinfer-python==0.6.6->vllm) (8.3.2)
+Collecting nvidia-ml-py (from flashinfer-python==0.6.6->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/8a/24/fc256107d23597fa33d319505ce77160fa1a2349c096d01901ffc7cb7fc4/nvidia_ml_py-13.595.45-py3-none-any.whl (51 kB)
+Requirement already satisfied: packaging>=24.2 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from flashinfer-python==0.6.6->vllm) (26.0)
+Collecting tabulate (from flashinfer-python==0.6.6->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/99/55/db07de81b5c630da5cbf5c7df646580ca26dfaefa593667fc6f2fe016d2e/tabulate-0.10.0-py3-none-any.whl (39 kB)
+Collecting interegular>=0.3.2 (from lm-format-enforcer==0.11.3->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c4/01/72d6472f80651673716d1deda2a5bbb633e563ecf94f4479da5519d69d25/interegular-0.3.3-py37-none-any.whl (23 kB)
+Collecting llvmlite<0.45,>=0.44.0dev0 (from numba==0.61.2->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/aa/46/8ffbc114def88cc698906bf5acab54ca9fdf9214fe04aed0e71731fb3688/llvmlite-0.44.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (42.4 MB)
+Collecting sympy>=1.13.3 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Requirement already satisfied: networkx>=2.5.1 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from torch==2.10.0->vllm) (3.4.2)
+Requirement already satisfied: jinja2 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from torch==2.10.0->vllm) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from torch==2.10.0->vllm) (2026.2.0)
+Collecting cuda-bindings==12.9.4 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7a/d8/b546104b8da3f562c1ff8ab36d130c8fe1dd6a045ced80b4f6ad74f7d4e1/cuda_bindings-12.9.4-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.1 MB)
+Collecting nvidia-cuda-nvrtc-cu12==12.8.93 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/05/6b/32f747947df2da6994e999492ab306a903659555dddc0fbdeb9d71f75e52/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (88.0 MB)
+Collecting nvidia-cuda-runtime-cu12==12.8.90 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0d/9b/a997b638fcd068ad6e4d53b8551a7d30fe8b404d6f1804abf1df69838932/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (954 kB)
+Collecting nvidia-cuda-cupti-cu12==12.8.90 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f8/02/2adcaa145158bf1a8295d83591d22e4103dbfd821bcaf6f3f53151ca4ffa/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.2 MB)
+Collecting nvidia-cudnn-cu12==9.10.2.21 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ba/51/e123d997aa098c61d029f76663dedbfb9bc8dcf8c60cbd6adbe42f76d049/nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl (706.8 MB)
+Collecting nvidia-cublas-cu12==12.8.4.1 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/dc/61/e24b560ab2e2eaeb3c839129175fb330dfcfc29e5203196e5541a4c44682/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl (594.3 MB)
+Collecting nvidia-cufft-cu12==11.3.3.83 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/1f/13/ee4e00f30e676b66ae65b4f08cb5bcbb8392c03f54f2d5413ea99a5d1c80/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (193.1 MB)
+Collecting nvidia-curand-cu12==10.3.9.90 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/fb/aa/6584b56dc84ebe9cf93226a5cde4d99080c8e90ab40f0c27bda7a0f29aa1/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl (63.6 MB)
+Collecting nvidia-cusolver-cu12==11.7.3.90 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/85/48/9a13d2975803e8cf2777d5ed57b87a0b6ca2cc795f9a4f59796a910bfb80/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl (267.5 MB)
+Collecting nvidia-cusparse-cu12==12.5.8.93 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c2/f5/e1854cb2f2bcd4280c44736c93550cc300ff4b8c95ebe370d0aa7d2b473d/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (288.2 MB)
+Collecting nvidia-cusparselt-cu12==0.7.1 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/56/79/12978b96bd44274fe38b5dde5cfb660b1d114f70a65ef962bcbbed99b549/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl (287.2 MB)
+Collecting nvidia-nccl-cu12==2.27.5 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/6e/89/f7a07dc961b60645dbbf42e80f2bc85ade7feb9a491b11a1e973aa00071f/nvidia_nccl_cu12-2.27.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (322.3 MB)
+Collecting nvidia-nvshmem-cu12==3.4.5 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b5/09/6ea3ea725f82e1e76684f0708bbedd871fc96da89945adeba65c3835a64c/nvidia_nvshmem_cu12-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (139.1 MB)
+Collecting nvidia-nvtx-cu12==12.8.90 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a2/eb/86626c1bbc2edb86323022371c39aa48df6fd8b0a1647bc274577f72e90b/nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (89 kB)
+Collecting nvidia-nvjitlink-cu12==12.8.93 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/f6/74/86a07f1d0f42998ca31312f998bd3b9a7eff7f52378f4f270c8679c77fb9/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (39.3 MB)
+Collecting nvidia-cufile-cu12==1.13.1.3 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/bb/fe/1bcba1dfbfb8d01be8d93f07bfc502c93fa23afa6fd5ab3fc7c1df71038a/nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+Collecting triton==3.6.0 (from torch==2.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/8c/f7/f1c9d3424ab199ac53c2da567b859bcddbb9c9e7154805119f8bd95ec36f/triton-3.6.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (188.1 MB)
+Requirement already satisfied: cuda-pathfinder~=1.1 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from cuda-bindings==12.9.4->torch==2.10.0->vllm) (1.5.3)
+Requirement already satisfied: httpx in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from model-hosting-container-standards<1.0.0,>=0.1.13->vllm) (0.28.1)
+Collecting jmespath (from model-hosting-container-standards<1.0.0,>=0.1.13->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/14/2f/967ba146e6d58cf6a652da73885f52fc68001525b4197effc174321d70b4/jmespath-1.1.0-py3-none-any.whl (20 kB)
+Requirement already satisfied: setuptools in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from model-hosting-container-standards<1.0.0,>=0.1.13->vllm) (81.0.0)
+Collecting starlette>=0.49.1 (from model-hosting-container-standards<1.0.0,>=0.1.13->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0b/c9/584bc9651441b4ba60cc4d557d8a547b5aff901af35bda3a4ee30c819b82/starlette-1.0.0-py3-none-any.whl (72 kB)
+Collecting supervisor>=4.2.0 (from model-hosting-container-standards<1.0.0,>=0.1.13->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/0e/65/5e726c372da8a5e35022a94388b12252710aad0c2351699c3d76ae8dba78/supervisor-4.3.0-py2.py3-none-any.whl (320 kB)
+Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (2.6.1)
+Requirement already satisfied: aiosignal>=1.4.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (1.4.0)
+Requirement already satisfied: async-timeout<6.0,>=4.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (5.0.1)
+Requirement already satisfied: attrs>=17.3.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (26.1.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (1.8.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (6.7.1)
+Requirement already satisfied: propcache>=0.2.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (0.4.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from aiohttp>=3.13.3->vllm) (1.23.0)
+Requirement already satisfied: idna>=2.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from yarl<2.0,>=1.17.0->aiohttp>=3.13.3->vllm) (3.11)
+Requirement already satisfied: anyio<5,>=3.5.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from anthropic>=0.71.0->vllm) (4.13.0)
+Collecting distro<2,>=1.7.0 (from anthropic>=0.71.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/12/b3/231ffd4ab1fc9d679809f356cebee130ac7daa00d6d6f3206dd4fd137e9e/distro-1.9.0-py3-none-any.whl (20 kB)
+Collecting docstring-parser<1,>=0.15 (from anthropic>=0.71.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl (22 kB)
+Collecting jiter<1,>=0.4.0 (from anthropic>=0.71.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2a/3b/4347e1d6c2a973d653bbb7a2d671a2d2426e54b52ba735b8ff0d0a29b75c/jiter-0.14.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (358 kB)
+Collecting sniffio (from anthropic>=0.71.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl (10 kB)
+Requirement already satisfied: exceptiongroup>=1.0.2 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from anyio<5,>=3.5.0->anthropic>=0.71.0->vllm) (1.3.1)
+Requirement already satisfied: certifi in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from httpx->model-hosting-container-standards<1.0.0,>=0.1.13->vllm) (2026.2.25)
+Requirement already satisfied: httpcore==1.* in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from httpx->model-hosting-container-standards<1.0.0,>=0.1.13->vllm) (1.0.9)
+Requirement already satisfied: h11>=0.16 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from httpcore==1.*->httpx->model-hosting-container-standards<1.0.0,>=0.1.13->vllm) (0.16.0)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.12.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/78/b6/6307fbef88d9b5ee7421e68d78a9f162e0da4900bc5f5793f6d3d0e34fb8/annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Collecting pydantic-core==2.46.3 (from pydantic>=2.12.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2a/6d/c228219080817bec4982f9531cadb18da6aaa770fdeb114f49c237ac2c9f/pydantic_core-2.46.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+Collecting typing-inspection>=0.4.2 (from pydantic>=2.12.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/dc/9b/47798a6c91d8bdb567fe2698fe81e0c6b7cb7ef4d13da4114b41d239f65d/typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Requirement already satisfied: annotated-doc>=0.0.2 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from fastapi>=0.115.0->fastapi[standard]>=0.115.0->vllm) (0.0.4)
+Collecting fastapi-cli>=0.0.8 (from fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/c7/4b/68f9fe268e535d79c76910519530026a4f994ce07189ac0dded45c6af825/fastapi_cli-0.0.24-py3-none-any.whl (12 kB)
+Collecting fastar>=0.9.0 (from fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/4a/52/18e8d55c0d3d917713f381cb2d0cb793da00c209c802e011d8dc72018cd5/fastar-0.11.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (823 kB)
+Collecting python-multipart>=0.0.18 (from fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/9a/22/f1925cdda983ab66fc8ec6ec8014b959262747e58bdca26a4e3d1da29d56/python_multipart-0.0.26-py3-none-any.whl (28 kB)
+Collecting email-validator>=2.0.0 (from fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/de/15/545e2b6cf2e3be84bc1ed85613edd75b8aea69807a71c26f4ca6a9258e82/email_validator-2.3.0-py3-none-any.whl (35 kB)
+Collecting uvicorn>=0.12.0 (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/b7/23/a5bbd9600dd607411fa644c06ff4951bec3a4d82c4b852374024359c19c0/uvicorn-0.44.0-py3-none-any.whl (69 kB)
+Collecting pydantic-settings>=2.0.0 (from fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/01/dd/bebff3040138f00ae8a102d426b27349b9a49acc310fcae7f92112d867e3/pydantic_settings-2.14.0-py3-none-any.whl (60 kB)
+Collecting pydantic-extra-types>=2.0.0 (from fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/17/c1/3226e6d7f5a4f736f38ac11a6fbb262d701889802595cdb0f53a885ac2e0/pydantic_extra_types-2.11.1-py3-none-any.whl (79 kB)
+Collecting dnspython>=2.0.0 (from email-validator>=2.0.0->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/ba/5a/18ad964b0086c6e62e2e7500f7edc89e3faa45033c71c1893d34eed2b2de/dnspython-2.8.0-py3-none-any.whl (331 kB)
+Requirement already satisfied: typer>=0.16.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.24.1)
+Collecting rich-toolkit>=0.14.8 (from fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/fb/3c/c923619f6d2f5fafcc96fec0aaf9550a46cd5b6481f06e0c6b66a2a4fed0/rich_toolkit-0.19.7-py3-none-any.whl (32 kB)
+Collecting tomli>=2.0.0 (from fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/7b/61/cceae43728b7de99d9b847560c262873a1f6c98202171fd5ed62640b494b/tomli-2.4.1-py3-none-any.whl (14 kB)
+Collecting fastapi-cloud-cli>=0.1.1 (from fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/50/31/fa442466bacadffec3d6611509d6ea391b6ca01b6ee0d4af835bfdea3483/fastapi_cloud_cli-0.17.0-py3-none-any.whl (33 kB)
+Collecting rignore>=0.5.1 (from fastapi-cloud-cli>=0.1.1->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/90/fb/9a3f3156c6ed30bcd597e63690353edac1fcffe9d382ad517722b56ac195/rignore-0.7.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (959 kB)
+Collecting sentry-sdk>=2.20.0 (from fastapi-cloud-cli>=0.1.1->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/fa/eb/d875669993b762556ae8b2efd86219943b4c0864d22204d622a9aee3052b/sentry_sdk-2.58.0-py2.py3-none-any.whl (460 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from jinja2->torch==2.10.0->vllm) (3.0.3)
+Collecting jsonschema>=4.21.1 (from mistral_common>=1.10.0->mistral_common[image]>=1.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4.21.1->mistral_common>=1.10.0->mistral_common[image]>=1.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=4.21.1->mistral_common>=1.10.0->mistral_common[image]>=1.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl (26 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema>=4.21.1->mistral_common>=1.10.0->mistral_common[image]>=1.10.0->vllm)
+  Using cached https://pypi.tuna.tsinghua.edu.cn/packages/61/b5/707f6cf0066a6412aacc11d17920ea2e19e5b2f04081c64526eb35b5c6e7/rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (390 kB)
+Collecting nvidia-cutlass-dsl-libs-base==4.5.0.dev0 (from nvidia-cutlass-dsl>=4.4.0.dev1->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/43/db/7c0ec3c12ad85797941d19a217346a6576d73006ac8deccc0eb26ff5e5b6/nvidia_cutlass_dsl_libs_base-4.5.0.dev0-cp310-cp310-manylinux_2_28_x86_64.whl (74.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 74.4/74.4 MB 12.0 MB/s  0:00:07
+Collecting cuda-python>=12.8 (from nvidia-cutlass-dsl-libs-base==4.5.0.dev0->nvidia-cutlass-dsl>=4.4.0.dev1->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/4a/da/b4dbe129f941afe1c24a09ba53521b78875626763d96414798a74763282f/cuda_python-13.2.0-py3-none-any.whl (8.1 kB)
+INFO: pip is looking at multiple versions of cuda-python to determine which version is compatible with other requirements. This could take a while.
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/cd/08/b5e3b9822662d72d540d830531e3ab6a7cabbda3dd56175696aabccfeb76/cuda_python-13.1.1-py3-none-any.whl (8.0 kB)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/3d/4d/876c2f87d34ccde0f11688f07e98a43cb3498cc115ee85fc7ae79711b7ae/cuda_python-13.1.0-py3-none-any.whl (7.6 kB)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/31/5f/beaa12a11b051027eec0b041df01c6690db4f02e3b2e8fadd5a0eeb4df52/cuda_python-13.0.3-py3-none-any.whl (7.6 kB)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/36/4d/d04772e5ba415aad4633796d636a3abbd8f779b438c3441d795e6bc9f172/cuda_python-13.0.2-py3-none-any.whl (7.6 kB)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/02/02/078f4cba58349faad5597306ca54bf0bf129f8c713b261e1def59468a505/cuda_python-13.0.1-py3-none-any.whl (7.6 kB)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/05/99/7df7b57a5eba85b25a76c9c247c88e79770b4902bce266dbf0fc58f21198/cuda_python-13.0.0-py3-none-any.whl (7.6 kB)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/57/69/4a79126959ad6f1653504122ee1eb22d089dd6272d3fa37694dcdeb78ba5/cuda_python-12.9.6-py3-none-any.whl (7.6 kB)
+INFO: pip is still looking at multiple versions of cuda-python to determine which version is compatible with other requirements. This could take a while.
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0a/02/ce79a804a2d6ee7dc2d1637b75b7c3f01eb90a796915d4d3a1ac42e2d6e6/cuda_python-12.9.5-py3-none-any.whl (7.6 kB)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/af/f3/6b032a554019cfb3447e671798c1bd3e79b5f1af20d10253f56cea269ef2/cuda_python-12.9.4-py3-none-any.whl (7.6 kB)
+Collecting importlib-metadata<8.8.0,>=6.0 (from opentelemetry-api>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/fa/5e/f8e9a1d23b9c20a551a8a02ea3637b4642e22c2626e3a13a9a29cdea99eb/importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+Collecting zipp>=3.20 (from importlib-metadata<8.8.0,>=6.0->opentelemetry-api>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/08/8a/0861bec20485572fbddf3dfba2910e38fe249796cb73ecdeb74e07eeb8d3/zipp-3.23.1-py3-none-any.whl (10 kB)
+Collecting opentelemetry-exporter-otlp-proto-grpc==1.41.0 (from opentelemetry-exporter-otlp>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/81/f6/b09e2e0c9f0b5750cebc6eaf31527b910821453cef40a5a0fe93550422b2/opentelemetry_exporter_otlp_proto_grpc-1.41.0-py3-none-any.whl (20 kB)
+Collecting opentelemetry-exporter-otlp-proto-http==1.41.0 (from opentelemetry-exporter-otlp>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/64/b5/a214cd907eedc17699d1c2d602288ae17cb775526df04db3a3b3585329d2/opentelemetry_exporter_otlp_proto_http-1.41.0-py3-none-any.whl (22 kB)
+Collecting googleapis-common-protos~=1.57 (from opentelemetry-exporter-otlp-proto-grpc==1.41.0->opentelemetry-exporter-otlp>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b6/b0/be5d3329badb9230b765de6eea66b73abd5944bdeb5afb3562ddcd80ae84/googleapis_common_protos-1.74.0-py3-none-any.whl (300 kB)
+Collecting grpcio<2.0.0,>=1.63.2 (from opentelemetry-exporter-otlp-proto-grpc==1.41.0->opentelemetry-exporter-otlp>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/f9/96/f28660fe2fe0f153288bf4a04e4910b7309d442395135c88ed4f5b3b8b40/grpcio-1.80.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.8/6.8 MB 21.7 MB/s  0:00:00
+Collecting opentelemetry-exporter-otlp-proto-common==1.41.0 (from opentelemetry-exporter-otlp-proto-grpc==1.41.0->opentelemetry-exporter-otlp>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/26/c4/78b9bf2d9c1d5e494f44932988d9d91c51a66b9a7b48adf99b62f7c65318/opentelemetry_exporter_otlp_proto_common-1.41.0-py3-none-any.whl (18 kB)
+Collecting opentelemetry-proto==1.41.0 (from opentelemetry-exporter-otlp-proto-grpc==1.41.0->opentelemetry-exporter-otlp>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/49/8c/65ef7a9383a363864772022e822b5d5c6988e6f9dabeebb9278f5b86ebc3/opentelemetry_proto-1.41.0-py3-none-any.whl (72 kB)
+Collecting protobuf!=6.30.*,!=6.31.*,!=6.32.*,!=6.33.0.*,!=6.33.1.*,!=6.33.2.*,!=6.33.3.*,!=6.33.4.*,>=5.29.6 (from vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/16/92/d1e32e3e0d894fe00b15ce28ad4944ab692713f2e7f0a99787405e43533a/protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+Collecting opentelemetry-semantic-conventions==0.62b0 (from opentelemetry-sdk>=1.27.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/58/6c/5e86fa1759a525ef91c2d8b79d668574760ff3f900d114297765eb8786cb/opentelemetry_semantic_conventions-0.62b0-py3-none-any.whl (231 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from requests>=2.26.0->vllm) (3.4.7)
+Requirement already satisfied: urllib3<3,>=1.26 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from requests>=2.26.0->vllm) (2.6.3)
+Collecting starlette>=0.49.1 (from model-hosting-container-standards<1.0.0,>=0.1.13->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/81/0d/13d1d239a25cbfb19e740db83143e95c772a1fe10202dda4b76792b114dd/starlette-0.52.1-py3-none-any.whl (74 kB)
+Collecting pycountry>=23 (from pydantic-extra-types[pycountry]>=2.10.5->mistral_common>=1.10.0->mistral_common[image]>=1.10.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/9c/42/7703bd45b62fecd44cd7d3495423097e2f7d28bc2e99e7c1af68892ab157/pycountry-26.2.16-py3-none-any.whl (8.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.0/8.0 MB 29.8 MB/s  0:00:00
+Collecting python-dotenv>=0.21.0 (from pydantic-settings>=2.0.0->fastapi[standard]>=0.115.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0b/d7/1959b9648791274998a9c3526f6d0ec8fd2233e4d4acce81bbae76b44b2a/python_dotenv-1.2.2-py3-none-any.whl (22 kB)
+Collecting torch-c-dlpack-ext (from quack-kernels>=0.2.7->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/a1/e9/a1f9584a3af4ac6ae5ad5cf86927d8c3a9b6bb50d54e54d19313411216a0/torch_c_dlpack_ext-0.1.5-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (879 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 879.5/879.5 kB 62.7 MB/s  0:00:00
+Requirement already satisfied: rich>=13.7.1 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from rich-toolkit>=0.14.8->fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (15.0.0)
+Requirement already satisfied: markdown-it-py>=2.2.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from rich>=13.7.1->rich-toolkit>=0.14.8->fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (4.0.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from rich>=13.7.1->rich-toolkit>=0.14.8->fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (2.20.0)
+Requirement already satisfied: mdurl~=0.1 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from markdown-it-py>=2.2.0->rich>=13.7.1->rich-toolkit>=0.14.8->fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.1.2)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from sympy>=1.13.3->torch==2.10.0->vllm) (1.3.0)
+Requirement already satisfied: huggingface-hub<2.0,>=0.16.4 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from tokenizers>=0.21.1->vllm) (1.11.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.4.3 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers>=0.21.1->vllm) (1.4.3)
+Requirement already satisfied: safetensors>=0.4.3 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from transformers!=5.0.*,!=5.1.*,!=5.2.*,!=5.3.*,!=5.4.*,!=5.5.0,>=4.56.0->vllm) (0.7.0)
+Requirement already satisfied: shellingham>=1.3.0 in /mnt/afs/250010193/miniconda3/envs/cs5296/lib/python3.10/site-packages (from typer>=0.16.0->fastapi-cli>=0.0.8->fastapi-cli[standard]>=0.0.8; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (1.5.4)
+Collecting httptools>=0.6.3 (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/f5/71/b0a9193641d9e2471ac541d3b1b869538a5fb6419d52fd2669fa9c79e4b8/httptools-0.7.1-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (440 kB)
+Collecting uvloop>=0.15.1 (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b3/f6/21657bb3beb5f8c57ce8be3b83f653dd7933c2fd00545ed1b092d464799a/uvloop-0.22.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.7/3.7 MB 59.9 MB/s  0:00:00
+Collecting websockets>=10.4 (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/9d/2f/4b3ca7e106bc608744b1cdae041e005e446124bebb037b18799c2d356864/websockets-16.0-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (183 kB)
+Collecting httpx-sse>=0.4 (from mcp->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/d2/fd/6668e5aec43ab844de6fc74927e155a3b37bf40d7c3790e49fc0406b6578/httpx_sse-0.4.3-py3-none-any.whl (9.0 kB)
+Collecting pyjwt>=2.10.1 (from pyjwt[crypto]>=2.10.1->mcp->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/e5/7a/8dd906bd22e79e47397a61742927f6747fe93242ef86645ee9092e610244/pyjwt-2.12.1-py3-none-any.whl (29 kB)
+Collecting sse-starlette>=1.6.1 (from mcp->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/f8/7f/3de5402f39890ac5660b86bcf5c03f9d855dad5c4ed764866d7b592b46fd/sse_starlette-3.3.4-py3-none-any.whl (14 kB)
+Collecting cryptography>=3.4.0 (from pyjwt[crypto]>=2.10.1->mcp->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/c7/08/ffd537b605568a148543ac3c2b239708ae0bd635064bab41359252ef88ed/cryptography-46.0.7-cp38-abi3-manylinux_2_28_x86_64.whl (4.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 18.1 MB/s  0:00:00
+Collecting cffi>=2.0.0 (from cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/98/29/9b366e70e243eb3d14a5cb488dfd3a0b6b2f1fb001a203f653b93ccfac88/cffi-2.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (216 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp->vllm)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0c/c3/44f3fbbfa403ea2a7c779186dc20772604442dde72947e7d01069cbe98e3/pycparser-3.0-py3-none-any.whl (48 kB)
+Installing collected packages: supervisor, py-cpuinfo, nvidia-ml-py, nvidia-cusparselt-cu12, zipp, websockets, uvloop, uvicorn, typing-inspection, triton, tomli, tabulate, sympy, sniffio, setproctitle, sentry-sdk, sentencepiece, rpds-py, rignore, pyzmq, python-multipart, python-json-logger, python-dotenv, pyjwt, pydantic-core, pycparser, pycountry, pybase64, protobuf, prometheus_client, pillow, partial-json-parser, outlines_core, opencv-python-headless, nvidia-nvtx-cu12, nvidia-nvshmem-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufile-cu12, nvidia-cudnn-frontend, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, ninja, msgspec, loguru, llvmlite, llguidance, lark, jmespath, jiter, interegular, ijson, httpx-sse, httptools, grpcio, flashinfer-cubin, fastar, einops, docstring-parser, dnspython, distro, diskcache, cuda-bindings, cloudpickle, cbor2, cachetools, blake3, astor, apache-tvm-ffi, annotated-types, tiktoken, referencing, pydantic, opentelemetry-proto, nvidia-cusparse-cu12, nvidia-cufft-cu12, nvidia-cudnn-cu12, numba, importlib-metadata, googleapis-common-protos, gguf, email-validator, depyf, cuda-python, cffi, watchfiles, starlette, rich-toolkit, pydantic-settings, pydantic-extra-types, opentelemetry-exporter-otlp-proto-common, opentelemetry-api, openai-harmony, nvidia-cutlass-dsl-libs-base, nvidia-cusolver-cu12, lm-format-enforcer, jsonschema-specifications, cryptography, torch, sse-starlette, prometheus-fastapi-instrumentator, opentelemetry-semantic-conventions, openai, nvidia-cutlass-dsl, jsonschema, fastapi, anthropic, torchvision, torchaudio, torch-c-dlpack-ext, opentelemetry-sdk, model-hosting-container-standards, mistral_common, mcp, flashinfer-python, fastapi-cloud-cli, fastapi-cli, quack-kernels, opentelemetry-semantic-conventions-ai, opentelemetry-exporter-otlp-proto-http, opentelemetry-exporter-otlp-proto-grpc, xgrammar, opentelemetry-exporter-otlp, compressed-tensors, vllm
+  Attempting uninstall: triton
+    Found existing installation: triton 3.1.0
+    Uninstalling triton-3.1.0:
+      Successfully uninstalled triton-3.1.0
+  Attempting uninstall: sympy
+    Found existing installation: sympy 1.13.1
+    Uninstalling sympy-1.13.1:
+      Successfully uninstalled sympy-1.13.1
+  Attempting uninstall: nvidia-nvtx-cu12
+    Found existing installation: nvidia-nvtx-cu12 12.1.105
+    Uninstalling nvidia-nvtx-cu12-12.1.105:
+      Successfully uninstalled nvidia-nvtx-cu12-12.1.105
+  Attempting uninstall: nvidia-nvjitlink-cu12
+    Found existing installation: nvidia-nvjitlink-cu12 12.9.86
+    Uninstalling nvidia-nvjitlink-cu12-12.9.86:
+      Successfully uninstalled nvidia-nvjitlink-cu12-12.9.86
+  Attempting uninstall: nvidia-nccl-cu12
+    Found existing installation: nvidia-nccl-cu12 2.21.5
+    Uninstalling nvidia-nccl-cu12-2.21.5:
+      Successfully uninstalled nvidia-nccl-cu12-2.21.5
+  Attempting uninstall: nvidia-curand-cu12
+    Found existing installation: nvidia-curand-cu12 10.3.2.106
+    Uninstalling nvidia-curand-cu12-10.3.2.106:
+      Successfully uninstalled nvidia-curand-cu12-10.3.2.106
+  Attempting uninstall: nvidia-cuda-runtime-cu12
+    Found existing installation: nvidia-cuda-runtime-cu12 12.1.105
+    Uninstalling nvidia-cuda-runtime-cu12-12.1.105:
+      Successfully uninstalled nvidia-cuda-runtime-cu12-12.1.105
+  Attempting uninstall: nvidia-cuda-nvrtc-cu12
+    Found existing installation: nvidia-cuda-nvrtc-cu12 12.1.105
+    Uninstalling nvidia-cuda-nvrtc-cu12-12.1.105:
+      Successfully uninstalled nvidia-cuda-nvrtc-cu12-12.1.105
+  Attempting uninstall: nvidia-cuda-cupti-cu12
+    Found existing installation: nvidia-cuda-cupti-cu12 12.1.105
+    Uninstalling nvidia-cuda-cupti-cu12-12.1.105:
+      Successfully uninstalled nvidia-cuda-cupti-cu12-12.1.105
+  Attempting uninstall: nvidia-cublas-cu12
+    Found existing installation: nvidia-cublas-cu12 12.1.3.1
+    Uninstalling nvidia-cublas-cu12-12.1.3.1:
+      Successfully uninstalled nvidia-cublas-cu12-12.1.3.1
+  Attempting uninstall: cuda-bindings
+    Found existing installation: cuda-bindings 13.2.0
+    Uninstalling cuda-bindings-13.2.0:
+      Successfully uninstalled cuda-bindings-13.2.0
+  Attempting uninstall: nvidia-cusparse-cu12
+    Found existing installation: nvidia-cusparse-cu12 12.1.0.106
+    Uninstalling nvidia-cusparse-cu12-12.1.0.106:
+      Successfully uninstalled nvidia-cusparse-cu12-12.1.0.106
+  Attempting uninstall: nvidia-cufft-cu12
+    Found existing installation: nvidia-cufft-cu12 11.0.2.54
+    Uninstalling nvidia-cufft-cu12-11.0.2.54:
+      Successfully uninstalled nvidia-cufft-cu12-11.0.2.54
+  Attempting uninstall: nvidia-cudnn-cu12
+    Found existing installation: nvidia-cudnn-cu12 9.1.0.70
+    Uninstalling nvidia-cudnn-cu12-9.1.0.70:
+      Successfully uninstalled nvidia-cudnn-cu12-9.1.0.70
+  Attempting uninstall: nvidia-cusolver-cu12
+    Found existing installation: nvidia-cusolver-cu12 11.4.5.107
+    Uninstalling nvidia-cusolver-cu12-11.4.5.107:
+      Successfully uninstalled nvidia-cusolver-cu12-11.4.5.107
+  Attempting uninstall: torch
+    Found existing installation: torch 2.5.1+cu121
+    Uninstalling torch-2.5.1+cu121:
+      Successfully uninstalled torch-2.5.1+cu121
+
+Successfully installed annotated-types-0.7.0 anthropic-0.96.0 apache-tvm-ffi-0.1.10 astor-0.8.1 blake3-1.0.8 cachetools-7.0.6 cbor2-5.9.0 cffi-2.0.0 cloudpickle-3.1.2 compressed-tensors-0.15.0.1 cryptography-46.0.7 cuda-bindings-12.9.4 cuda-python-12.9.4 depyf-0.20.0 diskcache-5.6.3 distro-1.9.0 dnspython-2.8.0 docstring-parser-0.18.0 einops-0.8.2 email-validator-2.3.0 fastapi-0.136.0 fastapi-cli-0.0.24 fastapi-cloud-cli-0.17.0 fastar-0.11.0 flashinfer-cubin-0.6.6 flashinfer-python-0.6.6 gguf-0.18.0 googleapis-common-protos-1.74.0 grpcio-1.80.0 httptools-0.7.1 httpx-sse-0.4.3 ijson-3.5.0 importlib-metadata-8.7.1 interegular-0.3.3 jiter-0.14.0 jmespath-1.1.0 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 lark-1.2.2 llguidance-1.3.0 llvmlite-0.44.0 lm-format-enforcer-0.11.3 loguru-0.7.3 mcp-1.27.0 mistral_common-1.11.0 model-hosting-container-standards-0.1.14 msgspec-0.21.1 ninja-1.13.0 numba-0.61.2 nvidia-cublas-cu12-12.8.4.1 nvidia-cuda-cupti-cu12-12.8.90 nvidia-cuda-nvrtc-cu12-12.8.93 nvidia-cuda-runtime-cu12-12.8.90 nvidia-cudnn-cu12-9.10.2.21 nvidia-cudnn-frontend-1.18.0 nvidia-cufft-cu12-11.3.3.83 nvidia-cufile-cu12-1.13.1.3 nvidia-curand-cu12-10.3.9.90 nvidia-cusolver-cu12-11.7.3.90 nvidia-cusparse-cu12-12.5.8.93 nvidia-cusparselt-cu12-0.7.1 nvidia-cutlass-dsl-4.5.0.dev0 nvidia-cutlass-dsl-libs-base-4.5.0.dev0 nvidia-ml-py-13.595.45 nvidia-nccl-cu12-2.27.5 nvidia-nvjitlink-cu12-12.8.93 nvidia-nvshmem-cu12-3.4.5 nvidia-nvtx-cu12-12.8.90 openai-2.32.0 openai-harmony-0.0.8 opencv-python-headless-4.13.0.92 opentelemetry-api-1.41.0 opentelemetry-exporter-otlp-1.41.0 opentelemetry-exporter-otlp-proto-common-1.41.0 opentelemetry-exporter-otlp-proto-grpc-1.41.0 opentelemetry-exporter-otlp-proto-http-1.41.0 opentelemetry-proto-1.41.0 opentelemetry-sdk-1.41.0 opentelemetry-semantic-conventions-0.62b0 opentelemetry-semantic-conventions-ai-0.5.1 outlines_core-0.2.11 partial-json-parser-0.2.1.1.post7 pillow-12.2.0 prometheus-fastapi-instrumentator-7.1.0 prometheus_client-0.25.0 protobuf-6.33.6 py-cpuinfo-9.0.0 pybase64-1.4.3 pycountry-26.2.16 pycparser-3.0 pydantic-2.13.3 pydantic-core-2.46.3 pydantic-extra-types-2.11.1 pydantic-settings-2.14.0 pyjwt-2.12.1 python-dotenv-1.2.2 python-json-logger-4.1.0 python-multipart-0.0.26 pyzmq-27.1.0 quack-kernels-0.3.11 referencing-0.37.0 rich-toolkit-0.19.7 rignore-0.7.6 rpds-py-0.30.0 sentencepiece-0.2.1 sentry-sdk-2.58.0 setproctitle-1.3.7 sniffio-1.3.1 sse-starlette-3.3.4 starlette-0.52.1 supervisor-4.3.0 sympy-1.14.0 tabulate-0.10.0 tiktoken-0.12.0 tomli-2.4.1 torch-2.10.0 torch-c-dlpack-ext-0.1.5 torchaudio-2.10.0 torchvision-0.25.0 triton-3.6.0 typing-inspection-0.4.2 uvicorn-0.44.0 uvloop-0.22.1 vllm-0.19.1 watchfiles-1.1.1 websockets-16.0 xgrammar-0.1.33 zipp-3.23.1
